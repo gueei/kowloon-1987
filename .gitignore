@@ -1,0 +1,20 @@
+# Local dependencies, build output and downloads
+node_modules/
+/outputs/
+/work/build/
+.DS_Store
+.env
+.env.*
+*.log
+__pycache__/
+*.pyc
+
+# Keep the source tools and the three photographs used by the field guide.
+/work/art/*
+!/work/art/bake.cpp
+!/work/art/bake.sh
+!/work/art/materials.py
+!/work/art/subset.py
+!/work/art/gallery-counter.jpg
+!/work/art/gallery-chair.jpg
+!/work/art/gallery-approach.jpg

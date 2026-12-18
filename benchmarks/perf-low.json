@@ -1,0 +1,73 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "quality": "low",
+  "width": 844,
+  "height": 390,
+  "samples": 0,
+  "tests": [
+    {
+      "name": "Stall pan",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "worst": 16.8,
+      "over35": 0,
+      "longFrames": [],
+      "avgCalls": 362,
+      "maxTris": 835488
+    },
+    {
+      "name": "First stair transit",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "worst": 16.8,
+      "over35": 0,
+      "longFrames": [],
+      "avgCalls": 618,
+      "maxTris": 673306
+    },
+    {
+      "name": "Surgery pan",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "worst": 16.8,
+      "over35": 0,
+      "longFrames": [],
+      "avgCalls": 476,
+      "maxTris": 751712
+    },
+    {
+      "name": "Entire ascent",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "worst": 16.8,
+      "over35": 0,
+      "longFrames": [],
+      "avgCalls": 290,
+      "maxTris": 209880
+    },
+    {
+      "name": "First flyover",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "worst": 16.8,
+      "over35": 0,
+      "longFrames": [],
+      "avgCalls": 92,
+      "maxTris": 600268
+    }
+  ],
+  "end": {
+    "mode": "end",
+    "lockID": null
+  }
+}

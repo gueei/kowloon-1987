@@ -1,0 +1,170 @@
+[
+ {
+  "name": "closed",
+  "low": false,
+  "positions": 3945,
+  "bounds": [
+   -1.8,
+   1.65,
+   -1.4,
+   2.3
+  ],
+  "spills": [],
+  "triangles": 62716,
+  "hit": {}
+ },
+ {
+  "name": "closed",
+  "low": true,
+  "positions": 4118,
+  "bounds": [
+   -1.8,
+   1.65,
+   -1.4,
+   2.3
+  ],
+  "spills": [],
+  "triangles": 73796,
+  "hit": {}
+ },
+ {
+  "name": "clinic",
+  "low": false,
+  "positions": 9753,
+  "bounds": [
+   -1.8,
+   1.8,
+   -1.4,
+   12.7
+  ],
+  "spills": [],
+  "triangles": 184702,
+  "hit": {}
+ },
+ {
+  "name": "clinic",
+  "low": true,
+  "positions": 10214,
+  "bounds": [
+   -1.8,
+   1.8,
+   -1.4,
+   12.7
+  ],
+  "spills": [],
+  "triangles": 186404,
+  "hit": {}
+ },
+ {
+  "name": "incense",
+  "low": false,
+  "positions": 11710,
+  "bounds": [
+   -1.8,
+   1.8,
+   -1.4,
+   16.05
+  ],
+  "spills": [],
+  "triangles": 215502,
+  "hit": {}
+ },
+ {
+  "name": "incense",
+  "low": true,
+  "positions": 12267,
+  "bounds": [
+   -1.8,
+   1.8,
+   -1.4,
+   16.05
+  ],
+  "spills": [],
+  "triangles": 211368,
+  "hit": {}
+ },
+ {
+  "name": "shaft",
+  "low": false,
+  "positions": 12736,
+  "bounds": [
+   -1.8,
+   1.8,
+   -1.4,
+   18.3
+  ],
+  "spills": [],
+  "triangles": 219030,
+  "hit": {}
+ },
+ {
+  "name": "shaft",
+  "low": true,
+  "positions": 13295,
+  "bounds": [
+   -1.8,
+   1.8,
+   -1.4,
+   18.3
+  ],
+  "spills": [],
+  "triangles": 214940,
+  "hit": {}
+ },
+ {
+  "name": "landing",
+  "low": false,
+  "positions": 515,
+  "bounds": [
+   -0.9,
+   0.9,
+   16.3,
+   18.2
+  ],
+  "spills": [],
+  "triangles": 0,
+  "hit": {}
+ },
+ {
+  "name": "landing",
+  "low": true,
+  "positions": 525,
+  "bounds": [
+   -0.9,
+   0.9,
+   16.3,
+   18.2
+  ],
+  "spills": [],
+  "triangles": 0,
+  "hit": {}
+ },
+ {
+  "name": "roof",
+  "low": false,
+  "positions": 36349,
+  "bounds": [
+   -4.6,
+   4.6,
+   14.9,
+   27.1
+  ],
+  "spills": [],
+  "triangles": 77556,
+  "hit": {}
+ },
+ {
+  "name": "roof",
+  "low": true,
+  "positions": 37357,
+  "bounds": [
+   -4.6,
+   4.6,
+   14.9,
+   27.1
+  ],
+  "spills": [],
+  "triangles": 76838,
+  "hit": {}
+ }
+]

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After Closing — Player’s field guide</title>
+<style>
+@@fonts@@
+:root{--red:#962f22;--ink:#172e2b;--paper:#f6f0e1;--line:#172e2b46;--muted:#4c605a;--serif:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);font:500 18px/1.52 Barlow,sans-serif}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1250px;padding:0 clamp(22px,6vw,75px)}
+header,footer,figcaption,.strap,.brand{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{border-bottom:2px solid;padding:29px 0 21px;gap:30px}
+.stamp{color:#ffedc5;background:var(--red);font:400 21px/1 Kowloon,serif;outline:1px solid currentColor;outline-offset:-4px;padding:6px;transform:rotate(-3deg);border-radius:3px;flex:none}
+.label,figcaption,footer,nav,.num{font:600 .88rem/1.3 Tall,sans-serif;letter-spacing:.115em;text-transform:uppercase}
+.brand{font-size:1.1rem;line-height:1.1;letter-spacing:.115em;gap:18px}
+.brand small{display:block;font:600 .68rem Barlow,sans-serif;color:var(--red);letter-spacing:.2em;margin-top:5px}
+nav{display:flex;gap:clamp(20px,3.7vw,50px)}
+a{color:inherit;text-underline-offset:.21em;text-decoration-thickness:1px}
+p a,li a{color:var(--red)}
+a:hover,summary:hover{color:#b33323}
+a:focus-visible,summary:focus-visible{outline:3px solid #ad412f;outline-offset:5px}
+nav a{text-decoration:none}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font:400 clamp(60px,9vw,116px)/1.03 var(--serif);letter-spacing:-.065em}
+h1 em{color:var(--red);letter-spacing:-.07em}
+h2{font-size:clamp(35px,4vw,54px);letter-spacing:-.045em}
+h3{font-size:1.18rem;font-weight:600;line-height:1.15;margin-bottom:10px}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:30px;margin:38px 0 29px}
+.play{display:inline-flex;align-items:center;justify-content:space-between;gap:35px;background:var(--ink);color:var(--paper);padding:14px 22px;font-size:18px;line-height:1.35;text-decoration:none;font-weight:600;white-space:nowrap;border-radius:2px}
+.play:hover{color:white;background:var(--red)}
+.play svg{width:18px;height:18px}
+.strap{padding:0 0 14px;color:var(--muted)}
+img{width:100%;display:block;height:auto}
+.lead img{height:clamp(270px,36vw,475px);object-fit:cover;object-position:50% 55%}
+figcaption{padding-top:11px;color:var(--muted);font-size:.81rem;letter-spacing:.095em}
+figcaption b,.num{color:var(--red)}
+.welcome{display:grid;grid-template-columns:1.36fr 1fr;gap:8%;align-items:start;margin:35px 0 55px}
+.welcome p:first-child{font:400 clamp(23px,2.65vw,34px)/1.29 var(--serif);letter-spacing:-.025em}
+section{border-top:1.5px solid;padding:27px 0 51px;scroll-margin-top:10px}
+.heading{display:flex;align-items:baseline;gap:20px;margin-bottom:32px}
+.num{font-size:1rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:33px 7%}
+.grid p+p,.text p+p{margin-top:16px}
+.keys{list-style:none;margin:0;padding:0}
+.keys li{display:flex;justify-content:space-between;gap:1em;padding:11px 0;border-bottom:1px solid var(--line);align-items:center}
+.keys li:first-child{padding-top:0}
+kbd{border:1px solid #172e2b70;min-width:31px;border-radius:4px;text-align:center;padding:3px 7px;font:600 .86rem/1.25 Barlow,sans-serif;white-space:nowrap}
+.note{border-left:3px solid var(--red);padding-left:16px;color:var(--muted);margin-top:22px}
+.middle{margin-bottom:52px}
+.middle img{max-height:530px;object-fit:cover;object-position:50% 53%}
+.rules{margin-top:24px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:1.14rem;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:24px;font-weight:600;padding:17px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 27px/1 var(--serif);color:var(--red)}
+details[open] summary::after{content:"−"}
+details[open] summary{color:var(--red)}
+ol{margin:0 0 25px;padding:0 1.3em;max-width:81ch}
+ol li{padding:0 0 10px .42em}
+li::marker{color:var(--red);font-weight:600}
+details figure{margin-bottom:32px}
+.text{max-width:78ch}
+footer{border-top:2px solid;padding:22px 0 45px;color:var(--muted)}
+@media(max-width:790px){
+:root{font-size:17px}header{gap:17px;flex-wrap:wrap;padding-top:19px}
+nav{flex-wrap:wrap;gap:12px 21px;font-size:.81rem}
+.hero{flex-wrap:wrap;gap:19px;margin:27px 0}
+.lead img,.middle img{height:auto}
+.grid,.welcome{grid-template-columns:1fr;gap:28px}
+.welcome{margin:27px 0 35px}
+.heading{gap:15px;margin-bottom:25px}
+section{padding:23px 0 35px}.middle{margin-bottom:36px}.play{padding:12px 17px;gap:32px;font-size:16px}
+figcaption,.strap,footer{font-size:.75rem;letter-spacing:.075em}
+figcaption span:last-child{max-width:65%;text-align:right}
+}
+@media(max-width:540px){
+.hero h1{font-size:15.2vw}.hero{margin:24px 0}.strap{font-size:.7rem}
+header{padding-bottom:15px}nav{width:100%;justify-content:space-between}
+}
+@media print{body{padding:12px}nav,.play,footer a{display:none}figure,details,.grid>div,.welcome{break-inside:avoid}section{padding:20px 0}h1{font-size:60px}.heading{margin-bottom:15px}}
+</style>
+</head>
+<body id="top">
+<header>
+<div class="brand label"><div class="stamp" lang="zh-Hant">九龍<br>城寨</div><div>Kowloon &nbsp; / &nbsp; 1987<small>Player’s field guide</small></div></div>
+<nav aria-label="Guide sections"><a href="#controls">Controls</a><a href="#walkthrough">Solutions</a><a href="#notes">History</a></nav>
+</header>
+<main>
+<div class="hero"><h1>After <em>Closing</em></h1>
+<a class="play" href="Kowloon%201987.html">Play the game <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 18 17 3M4 3h13v13"/></svg></a></div>
+<div class="strap label"><span>Kowloon Walled City</span><span>Wednesday &nbsp; 7 October 1987</span></div>
+<figure class="lead"><img width="1320" height="825" src="@@shot-counter@@" alt="Neon reflected on the wet tiles in front of the noodle counter."><figcaption><span><b>01</b> &nbsp; Wing Kee</span><span>Ground floor &nbsp; / &nbsp; Noodle stall</span></figcaption></figure>
+<div class="welcome"><p>The last bowl has been cleared. The stockpot is still steaming. Somewhere above the ceiling, a plane is coming in to land.</p>
+<p>Find a way from the locked noodle stall to the rooftops. Start with the little shapes in the neon. The shopkeeper liked to use the same design twice.</p></div>
+<section id="controls">
+<div class="heading"><span class="num">01</span><h2>Finding your way</h2></div>
+<div class="grid">
+<div><ul class="keys">
+<li>Walk <kbd>W A S D</kbd></li>
+<li>Look around <kbd>Drag</kbd></li>
+<li>Capture or release the mouse <kbd>F</kbd></li>
+<li>Inspect or use <kbd>E &nbsp; / &nbsp; Click</kbd></li>
+<li>Crouch or stand <kbd>C</kbd></li>
+<li>Switch to wall-snap <kbd>V</kbd></li>
+<li>Turn between walls <kbd>← &nbsp; →</kbd></li>
+<li>Bag and clues <kbd>I</kbd></li>
+<li>Ask for a hint <kbd>H</kbd></li>
+<li>Mute or unmute <kbd>M</kbd></li>
+<li>Hide or show the interface <kbd>Tab</kbd></li>
+<li>Back or pause <kbd>Esc</kbd></li>
+</ul></div>
+<div><h3>On a touchscreen</h3>
+<p>Move with the left thumbstick, swipe to look and tap a prop to approach it. Use the crouch button to look under the counter. Landscape gives you a wider view.</p>
+<p><strong>Wall-snap</strong> is the second button at the top right. Swipe sideways or use the arrows to turn. Tap a diamond to approach an object, the wall name to step back or an upward arrow to go through a doorway.</p>
+<p><strong>In close-up</strong>, drag to rotate, pinch or scroll to zoom and use the circular arrow to reset. On a computer, hold Shift while dragging to pan. Select the action below the object to take it or use a matching item.</p>
+<p><strong>At a lock</strong>, turn the wheels by tapping them. Drag the sliders up and down. Number keys also operate the corresponding controls. On a keypad, enter the digits directly.</p>
+<p class="note">The light bulb offers a clue first. A second tap reveals the answer. You can reopen anything you’ve examined from the bag.</p>
+</div>
+</div>
+</section>
+<section id="setup">
+<div class="heading"><span class="num">02</span><h2>Before you start</h2></div>
+<div class="grid">
+<div><h3>Opening and saving</h3>
+<p>Open <strong>Kowloon 1987.html</strong> in a current browser with WebGL 2 and hardware acceleration. The game runs offline. For the Play link above, keep it beside this guide.</p>
+<p>Progress saves automatically where the browser allows local storage. Continue in the same browser at the same file location. Use <strong>Menu → Restart game</strong> to clear the saved route.</p></div>
+<div><h3>Picture and sound</h3>
+<p>Press <strong>P</strong> to adjust brightness, field of view, sensitivity, sound and graphics. Choose <strong>Performance</strong> for a lighter load, <strong>Balanced</strong> for everyday play or <strong>High</strong> for finer reflections. Leave adaptive resolution on if the frame rate dips.</p>
+<p>Use <strong>Reduce flicker and head bob</strong> for a steadier view. The menu also offers full screen where supported. Audio starts with your first input. Try headphones for the game of mahjong next door.</p></div>
+</div></section>
+<figure class="middle"><img width="1320" height="825" loading="lazy" src="@@shot-chair@@" alt="A worn green hydraulic chair, light box, birdcages and red shrine in the upstairs surgery."><figcaption><span><b>02</b> &nbsp; The surgery</span><span>First floor &nbsp; / &nbsp; Dental clinic</span></figcaption></figure>
+<section id="walkthrough">
+<div class="heading"><span class="num">03</span><h2>Sealed solutions</h2></div>
+<p>Open only the part you need. Each section contains the answers for that stretch of the route.</p>
+<div class="rules">
+<details><summary>The counter and the shutter</summary><ol>
+<li>The drawer’s symbols run bowl, fish, leaf, coin. Match them to the neon and set the dots to <strong>blue, pink, green, gold</strong>. Open the drawer and take the crank.</li>
+<li>Fit the crank beside the gate and wind the shutter up. Crouch beneath the counter and take the trowel beside the green pot.</li>
+<li>Dig in the planter by the window. Take the dragon medallion.</li>
+</ol></details>
+<details><summary>The stone guardians and the gate</summary><ol>
+<li>Follow the four circled numbers on the ticket. Count the dots on the altar tiles and press them in order from one to four, <strong>blue, red, white, green</strong>.</li>
+<li>Take the key from under the raised lion. Open the wall cabinet, take the cub and place it on the empty pedestal.</li>
+<li>Use the trowel on the cracked plaster by the calendar. Set the phases in October date order, <strong>full moon, last quarter, new moon, first quarter</strong>. The left half is lit at last quarter.</li>
+<li>Take the phoenix medallion from the second pedestal. Fit the dragon above the phoenix on the folding gate. Fold it aside and climb the tiled stairs.</li>
+</ol></details>
+<details><summary>The cabinets in the surgery</summary><ol>
+<li>Read the birdcage tags from left to right. Set the medicine cabinet arrows to <strong>left, up, down, right</strong>, release the bars and take the dental film.</li>
+<li>Clip the film onto the viewer. Count the marks and slide the catches to <strong>2, 4, 1, 3</strong>, with 1 at the bottom. Take the long brass key.</li>
+</ol></details>
+<details><summary>The lacquer chests and the shrine</summary><ol>
+<li>Open the right chest with the long key. Take both the chart and the matches. The chart is in your bag.</li>
+<li>Set the left chest to <strong>fish, coin, knot</strong> above <strong>knot, fish, coin</strong>. Take both paper lanterns.</li>
+<li>Face Guan Yu. Place the dragon lantern on the left and the phoenix on the right. Light the wicks at the offering tray and wait for the shrine to slide aside.</li>
+</ol></details>
+<details><summary>The light-well and the final door</summary><ol>
+<li>Take the hand lantern beside the window in the incense room. Open the small drawer beneath the burner for the padlock key.</li>
+<li>Unlock the hatch. Light the lantern from the bag or at the hatch. Select the rope to climb.</li>
+<li>The four plates pass in the order <strong>3, 1, 4, 2</strong>. They’re also recorded in the bag. Enter the code and walk through the door.</li>
+<li>After the flight, choose <strong>Keep exploring</strong>. To go back down, return to the landing and inspect the rope guard marked <span lang="zh-Hant">落</span>.</li>
+</ol>
+<figure><img width="1320" height="825" loading="lazy" src="@@shot-approach@@" alt="A low four-engine jet passing over rooftop TV aerials at dusk."><figcaption><span><b>03</b> &nbsp; Dusk</span><span>Approach to Kai Tak</span></figcaption></figure>
+</details></div>
+</section>
+<section id="notes">
+<div class="heading"><span class="num">04</span><h2>Behind the rooms</h2></div>
+<div class="text">
+<p>The shops, owners and escape route are fictional. The <a href="https://www.amo.gov.hk/en/historic-buildings/monuments/kowloon/monuments_62/index.html">decision to clear the City</a> came in 1987. The game takes place on <a href="https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/1987e.pdf">Mid-Autumn evening</a>, when the blocks were still home to thousands of people.</p>
+<p><a href="https://www.mplus.org.hk/en/collection/objects/kowloon-walled-cityaerial-view-from-the-southwest-2013143/">Ian Lambot’s aerial view at M+</a> shows how tightly some 350 buildings fitted together. <a href="https://www.archdaily.com/493900/the-architecture-of-kowloon-walled-city-an-excerpt-from-city-of-darkness-revisited">Greg Girard and Lambot</a> describe how neighbours could share a stair. That detail gave the two businesses their connecting passage.</p>
+<p>The stall’s fabricated sign draws on the materials of <a href="https://www.mplus.org.hk/en/collection/objects/neon-sign-law-fu-kee-congee-and-noodle-expert-50-lyndhurst-terrace-central-hong-kong-2016439/">a Hong Kong noodle shop sign from around 1970</a>. Upstairs, <a href="https://gwulo.com/media/19655">David Brian’s photograph</a> informed the cramped dental setting. A <a href="https://www.heritagemuseum.gov.hk/en/resources/e_materials/birdcage.html">1981 bamboo birdcage</a> informed the shape and construction of the hanging cages.</p>
+<p>On the roof, look for the aerials and laundry visible in <a href="https://www.mplus.org.hk/en/collection/objects/kowloon-walled-city-103-2018220/">Ryuji Miyamoto’s 1987 photograph</a>. The flight imagines a classic 747 on the <a href="https://www.cad.gov.hk/reports/CADLink/Issue75.pdf#page=2">turn towards Runway 13</a>. Its timing, height and livery are creative choices.</p>
+</div>
+</section>
+</main>
+<footer><span>After Closing &nbsp; / &nbsp; Kowloon 1987</span><a href="#top">Back to top ↑</a></footer>
+<!--
+@@licenses@@
+-->
+</body></html>

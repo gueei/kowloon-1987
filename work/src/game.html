@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0d1514">
+<title>Kowloon 1987 · After Closing</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<canvas id="world" tabindex="0" aria-label="Kowloon Walled City, 1987. First-person escape game"></canvas>
+<div id="hud" hidden>
+ <div class="edge"></div>
+ <header id="place"><span class="seal" lang="zh-Hant"><span>九龍<br>城寨</span></span>
+  <div><p class="eyebrow" id="year">KOWLOON&nbsp; / &nbsp;1987</p><h1 id="location">Noodle Stall</h1></div></header>
+ <nav class="tools">
+  <button class="circle" id="sound" title="Turn sound on or off (M)" aria-label="Sound"></button>
+  <button class="circle" id="snap" title="Wall-snap mode (V)" aria-label="Wall-snap mode"></button>
+  <button class="circle" id="bag" title="Inventory (I)" aria-label="Inventory"><span id="bagCount" hidden></span></button>
+  <button class="circle" id="settings" title="Menu and controls (P)" aria-label="Menu and controls"></button>
+ </nav>
+ <div id="dots"></div>
+ <div id="reticle"></div>
+ <div id="focus" hidden><button id="focusButton"><kbd>E</kbd><span id="focusName"></span></button></div>
+ <div id="snapBar" hidden><button id="turnLeft" class="circle" aria-label="Turn left"></button><button id="wall" aria-label="Recenter on this wall" title="Recenter on this wall"></button><button id="turnRight" class="circle" aria-label="Turn right"></button></div>
+ <div id="tips">
+  <span><kbd>WASD</kbd> Move</span><span><b id="mouseIcon"></b> Drag to look</span><span><kbd>E</kbd> Inspect</span><span><kbd>C</kbd> Crouch</span>
+ </div>
+ <div id="touchTips">Swipe to look &nbsp; · &nbsp; Tap to inspect</div>
+ <div class="mobile" id="joy"><div id="thumb"></div></div>
+ <button class="circle mobile" id="duck" aria-label="Crouch"></button>
+ <button class="circle mobile" id="interact" aria-label="Interact"></button>
+ <button id="hint" class="circle" title="Get a hint (H)" aria-label="Get a hint"></button>
+ <p id="crouched" hidden><kbd>C</kbd> Crouched</p>
+ <div id="climbing" hidden><p class="eyebrow">Light-well</p><strong id="climbMarks"></strong></div>
+ <span id="fps" hidden></span>
+</div>
+<section id="inspect" hidden>
+ <button id="return" class="rect"><i data-icon="back"></i>Back</button>
+ <div id="inspectTools">
+  <button class="circle" id="zoomOut" title="Zoom out" aria-label="Zoom out"></button>
+  <button class="circle" id="zoomIn" title="Zoom in" aria-label="Zoom in"></button>
+  <button class="circle" id="resetView" title="Reset view" aria-label="Reset view"></button>
+ </div>
+ <p id="inspectHow">Drag to rotate &nbsp; · &nbsp; Scroll to zoom</p>
+ <div id="detail">
+  <p id="detailKicker" class="eyebrow"></p><h2 id="detailTitle"></h2>
+  <p id="info"></p>
+  <div id="values"></div>
+  <div id="inspectActions"><button id="secondary" class="rect"></button><button id="action" class="primary"></button></div>
+ </div>
+</section>
+<aside id="sheet" hidden>
+ <div id="sheetCover"></div>
+ <div id="drawerPanel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheetbar"><div><p id="sheetKicker" class="eyebrow">KOWLOON · 1987</p><h2 id="sheetTitle">Field notes</h2></div>
+   <button id="close" class="circle" title="Close" aria-label="Close"></button>
+  </div>
+  <div id="body"></div>
+ </div>
+</aside>
+<div class="status"><span id="toast" hidden role="status"></span></div>
+<div id="end" hidden><p class="eyebrow">九龍城寨 &nbsp; &nbsp; 7 OCTOBER 1987</p><h2>Above the city</h2><p id="endLine">You made it to the roof.</p>
+ <div><button class="rect" id="replay">Watch flyover</button><button class="primary" id="explore">Keep exploring</button></div></div>
+<div id="loader"><div class="seal large" lang="zh-Hant"><span>九龍<br>城寨</span></div><p class="eyebrow">Hong Kong  &nbsp; / &nbsp;  1987</p><h2>Kowloon</h2><div class="loading"><b></b></div><p id="loadMsg">Opening the noodle stall</p></div>
+<noscript>This game uses JavaScript and WebGL 2. Open this file in a current web browser.</noscript>
+@@JS@@
+</body></html>
